@@ -26,3 +26,6 @@ if (count.total === 0) {
     insert.run('Bella', 'Dog', 2, 150, 1);
     insert.run('Milo', 'Cat', 1, 80, 1);
 }
+
+// Share the database connection with other files (server.js)
+module.exports = db;
